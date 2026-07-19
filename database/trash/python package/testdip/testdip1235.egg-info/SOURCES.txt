@@ -1,0 +1,6 @@
+README.md
+setup.py
+testdip1235.egg-info/PKG-INFO
+testdip1235.egg-info/SOURCES.txt
+testdip1235.egg-info/dependency_links.txt
+testdip1235.egg-info/top_level.txt

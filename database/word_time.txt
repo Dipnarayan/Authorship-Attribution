@@ -1,0 +1,8 @@
+go-went-gone
+is-was-null
+do-did-done
+has-had-null
+have-had-null
+null-null-shall
+null-null-will
+may-might-null

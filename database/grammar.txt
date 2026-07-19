@@ -1,0 +1,1 @@
+indefinite_pronoun_person,indefinite_pronoun_place,indefinite_pronoun_thing,possessive_adjective,possessive_pronoun,object_pronoun,reflexive_pronoun,relation,subject_pronoun,modal_verb,noun,opposite,places,preposition,profession,pronoun,thirdps,verb,wh,word_time,adjective,adverb,article,aux_verb
